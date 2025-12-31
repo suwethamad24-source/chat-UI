@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chat UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-100 flex items-center justify-center min-h-screen">
+
+  <!-- CHAT CONTAINER -->
+  <div class="w-full max-w-md bg-white shadow-xl rounded-2xl flex flex-col h-[600px] overflow-hidden">
+
+    <!-- HEADER -->
+    <div class="flex items-center gap-3 p-4 border-b bg-white z-10">
+      <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a"
+           class="w-10 h-10 rounded-full object-cover" />
+      <div>
+        <h3 class="font-semibold">Buddy</h3>
+        <p class="text-xs text-green-500">Active now</p>
+      </div>
+    </div>
+
+    <!-- MESSAGES WITH WALLPAPER -->
+    <div
+      class="flex-1 overflow-y-auto p-4 bg-cover bg-center relative"
+      style="background-image: url('CAMSZxowKg5aQ3BkNnV6TTFUTUJQTTIOWkNwZDZ1ek0xVE1CUE06DnE3OGRHVHF3dmtJelZNIAQqLwobXy01eFBhY1BES3VLTnNlTVBtcGJkd0FRXzkxEg5aQ3BkNnV6TTFUTUJQTRgAMAEYByCrt7DIAzACSgoIAhACGAIgAigC');"
+    >
+
+      <!-- DARK OVERLAY -->
+      <div class="absolute inset-0 bg-black/30"></div>
+
+      <!-- MESSAGES -->
+      <div class="relative space-y-4">
+
+        <!-- RECEIVED -->
+        <div class="flex items-end gap-2">
+          <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a"
+               class="w-7 h-7 rounded-full object-cover" />
+          <div class="bg-white px-4 py-2 rounded-2xl rounded-bl-none shadow text-sm">
+            Hey 👋 How was your day?
+          </div>
+        </div>
+
+        <!-- SENT -->
+        <div class="flex justify-end">
+          <div class="bg-cyan-600 text-white px-4 py-2 rounded-2xl rounded-br-none text-sm">
+            Good 😄 Just working on UI 
+
+         
+
